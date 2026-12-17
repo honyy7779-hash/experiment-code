@@ -1,0 +1,45 @@
+# 双层网络研究实验索引
+
+## 模块实验目录
+
+| 路径 | 用途 |
+|---|---|
+| [MultiDismantler](MultiDismantler/README.md) | 指定原始基线，保留原文件 |
+| [m1](m1/README.md) | 模块一，网络建模与级联 |
+| [m2](m2/README.md) | 模块二，图表示、节点电导与多尺度加权路径编码 |
+| [m3](m3/README.md) | 模块三，强化学习与决策 |
+| [m4](m4/README.md) | 模块四，功能评价与奖励 |
+| [m1_m4](m1_m4/README.md) | 模块一与模块四联合控制变量实验 |
+| [m1_m3_m4](m1_m3_m4/README.md) | 模块一、三、四联合实验，通信图与功能电导引导的非对称 PPO |
+| [m1_m2_m3_m4](m1_m2_m3_m4/README.md) | 四模块联合实验，标准 PPO 下的多尺度加权路径编码及历史对照 |
+
+同模块的不同方案分别建立 `exp编号_方案名/`，每个方案内按训练组或运行编号区分。跨模块对照单独归档，各模块通过索引引用同一份结果。
+
+## 历史研究记录
+
+当前有效方案与结果：[研究内容一：连通与功能鲁棒性](research_content_01/README.md)。
+
+研究内容二：[双层GATv2＋PPO三目标拆解初步验证](research_content_02/README.md)，比较连通、功能与联合目标，使用CUDA训练与统一测试评价。
+
+研究内容二的 DLGT＋PPO 实验已完成五种子独立测试。90 张 ER–ER 图上的连通面积比官方 MultiDismantler 低 11.28%，配对 95% 区间为 9.35%–13.23%。[实验报告](research_content_02/experiments/exp15_dlgt/runs/20261210_er100_dlgt_s5/REPORT.md)
+
+研究内容二最新完整对照：[固定E编码器的连通/联合目标实验](research_content_02/experiments/exp13_complete_cf_control/runs/20261206_e_c_cf_full20/REPORT.md)。10个模型、200个验证候选及90张全新测试图已完成，792项核验通过；统一联合选模后，尚未确认联合目标的额外收益。中断模型的同条件重算与额外计算量已单独归档。
+
+研究内容二节点对关系编码：[PAIR_ENCODER_REPORT1](research_content_02/experiments/exp14_pair_relation_encoding/runs/20261206_pair_relations/PAIR_ENCODER_REPORT1.md)。A/E/G/P/R表征、数学反例、监督读出及小预算PPO诊断已完成；按验证收敛规则扩展G/R至5种子×160更新，并在90张全新ER–ER图上正式评价。R通过关系读出准入，但联合面积显著劣于复用的E-CF基线和G-CF（Holm2校正p均为0.0002）；138项审计全部通过。
+
+研究内容二后续：[双价值Critic实现与单头/双头配对消融](research_content_02/reports/exp01_dual_critic_results.md)。已完成真实CUDA重训与核验；双头分别估计连通、功能的后续回报，当前尚未验证出稳定性能提升。
+
+研究内容二诊断：[实际指标、面积奖励与冻结图表示](research_content_02/reports/exp02_diagnostics_results.md)。汇集四指标曲线与原日志，并在132张独立新图上完成读出诊断；全部72项核验通过，原模型保持冻结。
+
+研究内容二Actor对照：[ER–ER的A/B/C五种子结果](research_content_02/reports/exp03_actor_encoding_results.md)。原单头Critic下比较GATv2、真实功能状态捷径及全局注意力；RTX 4090完成76,800回合，当前未验证出增强收益，保留全部负结果和计算开销。
+
+研究内容二路径编码：[需求—路径关系A/D/E验证](research_content_02/reports/exp05_path_encoding_results.md)。独立节点表征门槛通过后，仅训练D/E五种子PPO；两者联合面积均低于原A，配对区间支持该方向。E相对D的功能面积改善，联合面积增量仍有不确定性；完整保留控制、开销与原始结果。
+
+本轮已完成：[机制解释、4C平均度与独立验证总报告](research_content_01/reports/followup_20261205_results.md)。
+
+- `research_content_01/`：实验1—3、4A边重合率、4B层间度相关性、4C物理平均度及独立种子/规模验证。代码、配置、数据、图表和中文报告集中在此目录。
+- `archive/legacy_20261204/`：旧版空间网络试验的完整历史快照，包括当时的代码、说明和结果。与新方案参数、积分范围不同，不能混用。
+
+研究内容二、三分别使用 `research_content_02/`、`research_content_03/`；每个内容内部按实验编号、运行编号归档，不在根目录散放脚本与图表。
+
+用户已明确排除消息末尾误入的两张数值表，它们不参与实验。

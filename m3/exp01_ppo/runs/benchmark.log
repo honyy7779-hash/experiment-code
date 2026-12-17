@@ -1,0 +1,9 @@
+synthetic 32 60 graphs tested, 19 distinct model checkpoints
+synthetic 64 60 graphs tested, 19 distinct model checkpoints
+synthetic 128 60 graphs tested, 19 distinct model checkpoints
+synthetic 256 60 graphs tested, 19 distinct model checkpoints
+synthetic 512 60 graphs tested, 19 distinct model checkpoints
+synthetic 1024 60 graphs tested, 19 distinct model checkpoints
+real 214 1 graphs tested, 19 distinct model checkpoints
+real 279 1 graphs tested, 19 distinct model checkpoints
+real 676 1 graphs tested, 19 distinct model checkpoints

@@ -1,0 +1,29 @@
+{
+  "group": "electric_S25",
+  "alpha": 0.25,
+  "electric": true,
+  "row_mix": 0.25,
+  "parameters": 2045,
+  "seed": 2026,
+  "steps": 5000,
+  "selection": "min validation joint",
+  "batch": 768,
+  "lr": 0.0001,
+  "envs": 500,
+  "dim": 16,
+  "capacity": 100000,
+  "epsilon_decay": 2000,
+  "validate_every": 500,
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "torch": "2.3.1+cu121",
+  "initial_hash": "a877089997f0db87123081eb1bc3fb2e15860e0785f699e3021c0f94a1649778",
+  "hashes": {
+    "run.py": "6405831fdfb63e86f6f34fa0326ed7e59bc2654903691571b4dd7de0997cc033",
+    "core.py": "0938e54590731109ea37d61119c61d2b5b7ad6951ff471a5a5615855eafbdf60",
+    "electric.py": "ad4950f2b7cde3889d2e72a0235f8ba04ad942d7e13a8f7563861813cef7716b",
+    "model.py": "8db5c87c73b602694b420a5b9ed1becf284f7cef5e244639db52d525c5dd9116",
+    "learner.py": "435136e94addd414ac6f1ed4fa0d27759da4dadb546490e55a89f1d98fa33520",
+    "train_uv.jsonl": "fb9bcdbb1b48a7d235f48958f953175971d8637ecadc8e04063a7a9676502b1e",
+    "val_uv.jsonl": "dcd93de80205485bd76eae96499145b35738473295b2d54a83ede1bde24bd96e"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "E00": {
+    "records": 7590,
+    "max_abs_error": 0.0,
+    "mean_abs_difference_from_pooled": 0.005147142334068493
+  },
+  "E10": {
+    "records": 13452,
+    "max_abs_error": 0.0,
+    "mean_abs_difference_from_pooled": 0.005224472169022513
+  },
+  "E01": {
+    "records": 7590,
+    "max_abs_error": 1.7250769840382318e-09,
+    "mean_abs_difference_from_pooled": 0.0005807800514246556
+  },
+  "E11": {
+    "records": 13452,
+    "max_abs_error": 1.8585788637281997e-09,
+    "mean_abs_difference_from_pooled": 0.0004221932957985844
+  }
+}

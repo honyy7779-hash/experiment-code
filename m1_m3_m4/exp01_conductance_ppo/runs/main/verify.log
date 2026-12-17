@@ -1,0 +1,6 @@
+CPU replay of 32 episodes, 918 actions, 8 functional tail actions
+Max absolute pre-action F and reward errors: 2.974968738023165e-08 9.300163868186662e-10
+Actor isolation, matched initial policies, stored probabilities and GAE verified.
+Verified 52 hashes, including archived graph and sample lists.
+Same initial actors and training settings, all best and last checkpoints verified.
+Maximum absolute validation metric difference after checkpoint reload: 0.0

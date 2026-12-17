@@ -1,0 +1,5 @@
+Checked 62 files from exp02_total_conductance_ppo
+Checked 59 files from exp02_multiscale_paths
+Verified matched PPO, shared weights, trained blocks and 24 checkpoints. Max validation drift: 0.0
+Verified 76,800 graph scores, old summary matches, paired reductions and interactions.
+Experiment hashes: 69

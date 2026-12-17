@@ -1,0 +1,6 @@
+C matched original initialization and replayed 933 log probabilities
+D matched original initialization and replayed 933 log probabilities
+G matched original initialization and replayed 933 log probabilities
+H matched original initialization and replayed 933 log probabilities
+Independent CPU replay for C/D/G/H: 32 episodes, 914 shared actions
+Max feature errors: {'C': 1.1126200361033511e-07, 'D': 7.359402154349937e-07, 'H': 7.359402154349937e-07} max true reward error: 9.271157973278488e-10

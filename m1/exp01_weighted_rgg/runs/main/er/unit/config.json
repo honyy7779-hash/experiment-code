@@ -1,0 +1,23 @@
+{
+  "kind": "er",
+  "cost": "unit",
+  "out": "runs/main/er",
+  "seed": 2026,
+  "dim": 32,
+  "batch": 768,
+  "envs": 500,
+  "collect_every": 125,
+  "capacity": 100000,
+  "target_every": 1000,
+  "validate_every": 2500,
+  "validation": 512,
+  "lr": 0.0001,
+  "updates": 100000,
+  "minutes": 120.0,
+  "eager": false,
+  "graph_seed": 2026,
+  "validation_seed": 882103,
+  "torch": "2.3.1+cu121",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "parameters": 7925
+}

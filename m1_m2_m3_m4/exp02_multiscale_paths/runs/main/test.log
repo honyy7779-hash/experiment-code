@@ -1,0 +1,2 @@
+Circuit, shared-edge, removal, padding and permutation checks passed.
+Replay log probabilities: 933 gradient norms: [9.137525921687484e-05, 0.0001050787977874279, 0.00023162615252658725, 6.0286321968305856e-05, 0.00045335758477449417]

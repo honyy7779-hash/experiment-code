@@ -1,0 +1,4 @@
+return cost, -cost*self.rank/self.initial
+E00/E10: -cost * (LMCC_next / LMCC_initial)
+E01/E11: -cost * F_pair_next
+unit cost=1/N, gamma=1, n=5, terminal LMCC<=1

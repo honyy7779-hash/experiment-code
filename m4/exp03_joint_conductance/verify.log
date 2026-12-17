@@ -1,0 +1,3 @@
+unequal components, retained totals [0.20588235294117652, 0.7941176470588235] initial Q gap 2.1771586034446955e-05
+32 full trajectories, max abs error F, node rows [4.9960036108132044e-15, 2.980230917604132e-08] max abs area error 4.718447854656915e-16 alphas [0.0, 0.25, 0.5, 0.75, 1.0]
+verified replay transitions including terminal tail 27

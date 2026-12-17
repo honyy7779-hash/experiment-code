@@ -1,0 +1,28 @@
+Loaded unit step 85000, 7925 parameters
+g_32_unit_compact                    AUDC 0.065394   C* 0.115625   steps 6.8   0.45s
+gamma_32_unit_compact                AUDC 0.041996   C* 0.076563   steps 5.2   0.07s
+k_32_unit_compact                    AUDC 0.053307   C* 0.101562   steps 6.6   0.07s
+g_64_unit_compact                    AUDC 0.041333   C* 0.081250   steps 13.1   0.07s
+gamma_64_unit_compact                AUDC 0.024888   C* 0.050781   steps 8.4   0.08s
+k_64_unit_compact                    AUDC 0.046760   C* 0.086719   steps 11.6   0.07s
+g_128_unit_compact                   AUDC 0.025971   C* 0.054297   steps 21.6   0.09s
+gamma_128_unit_compact               AUDC 0.021768   C* 0.042578   steps 13.2   0.08s
+k_128_unit_compact                   AUDC 0.025229   C* 0.046875   steps 15.9   0.08s
+g_256_unit_compact                   AUDC 0.016960   C* 0.035937   steps 25.9   0.14s
+gamma_256_unit_compact               AUDC 0.011768   C* 0.022266   steps 13.1   0.08s
+k_256_unit_compact                   AUDC 0.017363   C* 0.034766   steps 21.8   0.09s
+g_512_unit_compact                   AUDC 0.017078   C* 0.033594   steps 50.9   0.30s
+gamma_512_unit_compact               AUDC 0.010124   C* 0.019727   steps 25.4   0.12s
+k_512_unit_compact                   AUDC 0.016970   C* 0.029980   steps 34.2   0.17s
+g_1024_unit_compact                  AUDC 0.013336   C* 0.026807   steps 67.9   0.59s
+gamma_1024_unit_compact              AUDC 0.010200   C* 0.017188   steps 40.5   0.26s
+k_1024_unit_compact                  AUDC 0.014284   C* 0.022754   steps 47.0   0.43s
+FAO_214_unit_compact                 AUDC 0.424943   C* 0.813084   steps 186.0   0.18s
+Celegans_279_unit_compact            AUDC 0.157525   C* 0.247312   steps 122.0   0.12s
+Drosophila_676_unit_compact          AUDC 0.046079   C* 0.076923   steps 146.0   0.14s
+FbTw_1043_unit_compact               AUDC 0.317575   C* 0.577181   steps 758.0   0.53s
+NetSci_1400_unit_compact             AUDC 0.051973   C* 0.098571   steps 716.0   0.55s
+Sacchpomb_4092_unit_compact          AUDC 0.049065   C* 0.090176   steps 393.0   0.44s
+Homo_18222_unit_compact              AUDC 0.028039   C* 0.059928   steps 1985.0   2.59s
+Sanremo2016_56562_unit_compact       AUDC 0.001881   C* 0.007249   steps 1343.0   3.10s
+Total 12.12s

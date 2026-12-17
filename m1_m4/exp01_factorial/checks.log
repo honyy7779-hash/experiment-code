@@ -1,0 +1,7 @@
+uv 50 ms per batched step 15.657269954681396
+uv 100 ms per batched step 13.503587245941162
+uv 200 ms per batched step 55.28651475906372
+gmm 50 ms per batched step 15.776002407073975
+gmm 100 ms per batched step 15.098869800567627
+gmm 200 ms per batched step 58.69772434234619
+max abs error 1.0480505352461478e-13

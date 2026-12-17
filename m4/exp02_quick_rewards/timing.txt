@@ -1,0 +1,4 @@
+pair 67
+layer 53
+pooled 85
+audc 43

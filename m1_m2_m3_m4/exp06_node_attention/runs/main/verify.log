@@ -1,0 +1,9 @@
+Verified 62 archived dependencies and baseline files.
+Checked 1,600 new topologies against original graph pools.
+2500 steps, verified 42 checkpoints. Max validation drift 0.0
+Verified 67200 greedy score rows and matched overall contrasts.
+Bitwise reproduction of initial 2,500 steps (actor and critic): 6 of 6
+5000 steps, verified 12 checkpoints. Max validation drift 0.0
+Verified 19200 greedy score rows and matched overall contrasts.
+Verified diagnostic coverage and previous duplex ring solutions.
+Verified archive entries 163

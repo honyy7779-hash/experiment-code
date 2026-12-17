@@ -1,0 +1,6 @@
+Checked 62 files from exp02_total_conductance_ppo
+Checked 59 files from exp02_multiscale_paths
+Checked 69 files from exp03_path_controls
+Checked 30 checkpoints, max validation drift 0.0
+Checked all 67,200 scores, paired results, historical controls and frozen-policy probes.
+Archived 95 hashes.

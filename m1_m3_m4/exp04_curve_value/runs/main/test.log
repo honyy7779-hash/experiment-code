@@ -1,0 +1,3 @@
+Terminal zeros, right-censored masks, masked gradients and bootstrap verified.
+direct 933 steps: unchanged actor, exact area and GAE, matched initial curves, actual 4-step truncation verified.
+monotone 933 steps: unchanged actor, exact area and GAE, matched initial curves, actual 4-step truncation verified.

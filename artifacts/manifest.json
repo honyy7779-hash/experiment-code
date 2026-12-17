@@ -1,0 +1,74 @@
+{
+  "m1_m4/exp01_factorial/data/train_gmm.pt": {
+    "size": 301001698,
+    "sha256": "8ce114449bb2b955de75745033ea2de8ae2d2d3a2e4a9e004dc49c9bb9fa2b0c",
+    "parts": [
+      [
+        "data-train_gmm.pt.gz.part-000",
+        "69439542a1b059b0507abafa39bfeebb26e93ed1edec6635ce986c8135da4eb0"
+      ]
+    ]
+  },
+  "m1_m4/exp01_factorial/data/train_uv.pt": {
+    "size": 301001691,
+    "sha256": "967a925dcfb9c5f86d6579686d2359b41a22c21f0cacc29ed07192b9c0048d5b",
+    "parts": [
+      [
+        "data-train_uv.pt.gz.part-000",
+        "4cee0934437fb62e5699a90d351dc6f0955b1090c3df2ea8f54ce92d869f6c57"
+      ]
+    ]
+  },
+  "m1_m4/exp01_factorial/results/E00/rewards.npyseq": {
+    "size": 64219056,
+    "sha256": "fa28cf393c4f6ad25e778f0bada5ed352b914ff97ca279f9240390438897cdd1",
+    "parts": [
+      [
+        "E00-rewards.npyseq.gz.part-000",
+        "61481a860abd36bd284bc0345c7e66aba79d4ccfe0358859ca1bddcb6acadc21"
+      ]
+    ]
+  },
+  "m1_m4/exp01_factorial/results/E01/rewards.npyseq": {
+    "size": 64484076,
+    "sha256": "0f470e17b72aa693ea9a65339d23f25d6e516338e1eed45009ef2c4dee7c0c60",
+    "parts": [
+      [
+        "E01-rewards.npyseq.gz.part-000",
+        "678f626b4e0e2f127191348cf2d6460583b28c316575d53d92a41844bb90340b"
+      ]
+    ]
+  },
+  "m1_m4/exp01_factorial/results/E10/rewards.npyseq": {
+    "size": 151259316,
+    "sha256": "91a52e37093f47b35bb62df8bb2be9f903ac2e6b27328fa41b34c6563fa4ffdf",
+    "parts": [
+      [
+        "E10-rewards.npyseq.gz.part-000",
+        "a9b85d604f0ac166ee0aef7a327c7f6395697904afc126e6484c62ed958214ce"
+      ],
+      [
+        "E10-rewards.npyseq.gz.part-001",
+        "660b79c841e3a40566ae3bbc021252256b175cd90e5910e0250d94b7c337960e"
+      ]
+    ]
+  },
+  "m1_m4/exp01_factorial/results/E11/rewards.npyseq": {
+    "size": 154711796,
+    "sha256": "be3e4469efb738759735c592a4936b1c58a44a93c7b69e341c047d98d352c5f6",
+    "parts": [
+      [
+        "E11-rewards.npyseq.gz.part-000",
+        "a5af114c5243a9e50148a56b4c6ac1709037eec8eec6e0744beac4fd5fe66ff3"
+      ],
+      [
+        "E11-rewards.npyseq.gz.part-001",
+        "c542a7f9cfaad64b1420367d5f7480652904dd3d429efa6244004c5cff0a80df"
+      ],
+      [
+        "E11-rewards.npyseq.gz.part-002",
+        "f2874b1e12f5ce0059a11fa50b9169fbd3433861062a5a9bd0234642e5559f47"
+      ]
+    ]
+  }
+}

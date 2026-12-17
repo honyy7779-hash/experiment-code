@@ -1,0 +1,10 @@
+D ('F_t', 'D_t') 941 transitions equal to B; perturbed critic columns isolated from actor
+E ('F_t', 'D_t', 'P_t') 941 transitions equal to B; perturbed critic columns isolated from actor
+F ('F_t', 'D_t', 'P_t', 'control', 'data') 941 transitions equal to B; perturbed critic columns isolated from actor
+Independent CPU replay: 32 graphs, 923 actions
+Maximum errors for F, mismatch, pair share, control and data: [2.9677384216775238e-08, 2.9599844686423182e-08, 2.9729337103212572e-08, 5.6736663589518344e-08, 1.1663184062982168e-07]
+Maximum reward error: 9.22587395368879e-10
+Validated all 6 frozen-policy archives, masks, epoch choices and per-episode MSE.
+Verified prior hashes, including A/B scores, policies, simulator and graphs: 62
+Matched configuration, initial actor hashes and 30 checkpoints verified. Maximum validation RCF drift: 0.0
+Experiment hashes: 63
