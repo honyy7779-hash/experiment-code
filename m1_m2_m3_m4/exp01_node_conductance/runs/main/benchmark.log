@@ -1,0 +1,11 @@
+Verified 63 entries from /root/experiments/ADualindex/m1_m3_m4/exp03_critic_def/runs/main
+Verified 62 entries from /root/experiments/ADualindex/m1_m3_m4/exp02_total_conductance_ppo/runs/main
+2026 node best 2500 0.09805789847528251
+2026 disabled best 2500 0.09807745233999374
+2026 node last 2500 0.09805789847528251
+2027 node best 2000 0.09819443758484002
+2027 disabled best 2000 0.0982442964557033
+2027 node last 2500 0.09855321518010722
+2028 node best 2500 0.09754721670364797
+2028 disabled best 2500 0.09746578956558992
+2028 node last 2500 0.09754721670364797

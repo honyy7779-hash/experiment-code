@@ -1,0 +1,7 @@
+N0 {'mean': 0.500282, 'within_sd': 0.000387, 'channel_sd': 0.0, 'p01': 0.499529, 'p99': 0.501969, 'outside_pct': 0.0}
+N1 {'mean': 0.500838, 'within_sd': 0.001364, 'channel_sd': 0.0, 'p01': 0.498638, 'p99': 0.506146, 'outside_pct': 0.0}
+N2 {'mean': 0.500394, 'within_sd': 0.001492, 'channel_sd': 0.001325, 'p01': 0.494479, 'p99': 0.508623, 'outside_pct': 0.0}
+N3 {'mean': 0.499975, 'within_sd': 0.000113, 'channel_sd': 0.0, 'p01': 0.499594, 'p99': 0.500243, 'outside_pct': 0.0}
+N4 {'mean': 0.499946, 'within_sd': 0.001042, 'channel_sd': 0.000968, 'p01': 0.495545, 'p99': 0.504101, 'outside_pct': 0.0}
+M2 {'mean': 0.500905, 'within_sd': 0.001747, 'channel_sd': 0.0, 'p01': 0.498006, 'p99': 0.508512, 'outside_pct': 0.0}
+M4 {'mean': 0.499751, 'within_sd': 0.000715, 'channel_sd': 0.0, 'p01': 0.497131, 'p99': 0.501074, 'outside_pct': 0.0}

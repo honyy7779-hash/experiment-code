@@ -1,0 +1,9 @@
+Homo_18222_unit_reference            AUDC 0.027227   C* 0.060037   steps 1973.0   3.81s
+Homo_18222_unit_hda                  AUDC 0.029807   C* 0.064153   steps 2061.0   1.18s
+Homo_18222_degree_reference          AUDC 0.291385   C* 0.494870   steps 1940.0   3.52s
+Homo_18222_degree_hda                AUDC 0.315174   C* 0.510053   steps 2061.0   1.19s
+Sanremo2016_56562_unit_reference     AUDC 0.001395   C* 0.007249   steps 1338.0   3.84s
+Sanremo2016_56562_unit_hda           AUDC 0.001717   C* 0.009901   steps 1460.0   0.78s
+Sanremo2016_56562_degree_reference   AUDC 0.149619   C* 0.320823   steps 1331.0   4.30s
+Sanremo2016_56562_degree_hda         AUDC 0.164051   C* 0.347875   steps 1460.0   0.78s
+Total 19.87s

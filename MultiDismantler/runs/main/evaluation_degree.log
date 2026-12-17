@@ -1,0 +1,28 @@
+Loaded degree step 95000, 7925 parameters
+g_32_degree_compact                  AUDC 0.132505   C* 0.228146   steps 8.2   0.42s
+gamma_32_degree_compact              AUDC 0.093538   C* 0.188345   steps 6.6   0.06s
+k_32_degree_compact                  AUDC 0.122760   C* 0.247010   steps 8.4   0.05s
+g_64_degree_compact                  AUDC 0.114308   C* 0.227415   steps 15.1   0.06s
+gamma_64_degree_compact              AUDC 0.080787   C* 0.188576   steps 10.7   0.06s
+k_64_degree_compact                  AUDC 0.125597   C* 0.248497   steps 14.9   0.06s
+g_128_degree_compact                 AUDC 0.104548   C* 0.233454   steps 26.9   0.07s
+gamma_128_degree_compact             AUDC 0.100456   C* 0.215793   steps 16.5   0.06s
+k_128_degree_compact                 AUDC 0.096755   C* 0.206044   steps 21.7   0.08s
+g_256_degree_compact                 AUDC 0.121826   C* 0.253414   steps 52.0   0.14s
+gamma_256_degree_compact             AUDC 0.073390   C* 0.154975   steps 24.5   0.11s
+k_256_degree_compact                 AUDC 0.109161   C* 0.239379   steps 48.7   0.13s
+g_512_degree_compact                 AUDC 0.137786   C* 0.290556   steps 115.3   0.27s
+gamma_512_degree_compact             AUDC 0.079699   C* 0.182780   steps 55.7   0.21s
+k_512_degree_compact                 AUDC 0.136263   C* 0.297578   steps 116.6   0.26s
+g_1024_degree_compact                AUDC 0.135862   C* 0.326059   steps 268.0   0.80s
+gamma_1024_degree_compact            AUDC 0.118268   C* 0.290765   steps 194.4   0.80s
+k_1024_degree_compact                AUDC 0.118194   C* 0.280893   steps 243.5   1.05s
+FAO_214_degree_compact               AUDC 0.527777   C* 0.815457   steps 115.0   0.09s
+Celegans_279_degree_compact          AUDC 0.303713   C* 0.508721   steps 134.0   0.08s
+Drosophila_676_degree_compact        AUDC 0.208392   C* 0.430902   steps 160.0   0.09s
+FbTw_1043_degree_compact             AUDC 0.313276   C* 0.637564   steps 746.0   0.24s
+NetSci_1400_degree_compact           AUDC 0.189794   C* 0.445371   steps 755.0   0.26s
+Sacchpomb_4092_degree_compact        AUDC 0.368748   C* 0.750431   steps 1231.0   0.56s
+Homo_18222_degree_compact            AUDC 0.244594   C* 0.780969   steps 6838.0   5.99s
+Sanremo2016_56562_degree_compact     AUDC 0.155871   C* 0.343275   steps 1601.0   1.46s
+Total 14.46s

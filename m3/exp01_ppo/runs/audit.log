@@ -1,0 +1,4 @@
+Baseline source and data hashes match.
+DQN matches historical seed 2026 at 250 and 2500 updates for both costs.
+All 12 configurations and 30 checkpoints verified.
+All 13,068 test rows accounted for. Synthetic means and relative changes verified.

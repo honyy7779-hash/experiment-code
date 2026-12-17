@@ -1,0 +1,5 @@
+CPU replay: 32 graphs, 914 actions. GAE passed.
+Maximum absolute errors for features and rewards: 7.359402154349937e-07 9.271157973278488e-10
+Verified baseline archive entries: 62
+Verified shared initialization, PPO parameters, active branches and 18 checkpoints. Max validation drift: 0.0
+Experiment hashes: 59

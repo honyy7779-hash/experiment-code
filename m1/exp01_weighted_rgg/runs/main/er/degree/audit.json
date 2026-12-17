@@ -1,0 +1,40 @@
+{
+  "trajectories": 1080,
+  "actions": 136546,
+  "max_absolute_error": 1.4419838334500668e-07,
+  "checkpoints": [
+    {
+      "kind": "baseline",
+      "cost": "degree",
+      "label": "best",
+      "update": 95000,
+      "parameters": 7925,
+      "sha256": "d7c2337acf8cc37fda15c808f9ace280a32fdd81c34080a3f8a4529a2181bd99"
+    },
+    {
+      "kind": "baseline",
+      "cost": "degree",
+      "label": "last",
+      "update": 100000,
+      "parameters": 7925,
+      "sha256": "628f30bb9eb6c073e90fca4d16d30a45d04547825fee0738f87332547576a765"
+    },
+    {
+      "kind": "er",
+      "cost": "degree",
+      "label": "best",
+      "update": 92500,
+      "parameters": 7925,
+      "sha256": "317e69daa6e4a55830a6b803b798c0b3ec9a0f75e883d3439311d757db937d67"
+    },
+    {
+      "kind": "er",
+      "cost": "degree",
+      "label": "last",
+      "update": 100000,
+      "parameters": 7925,
+      "sha256": "6bf282d0fe7aecfc3447d4803751bc7a9c1261bc3e8bfcfbe3eb8732492211f2"
+    }
+  ],
+  "model_source_sha256": "8db5c87c73b602694b420a5b9ed1becf284f7cef5e244639db52d525c5dd9116"
+}

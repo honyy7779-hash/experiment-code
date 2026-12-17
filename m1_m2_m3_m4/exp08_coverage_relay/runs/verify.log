@@ -1,0 +1,10 @@
+Verified 163 archived dependencies and baseline files.
+Checked 1,600 new topologies against the verified experiment 06 index.
+2500 steps, verified 72 checkpoints. Max validation drift 0.0
+Verified 115200 greedy score rows and matched overall contrasts.
+Verified 268 experiment 07 entries and its supplemental probes.
+Exact retraining match A N0
+Exact retraining match B R0
+Exact retraining match E R0h
+Verified diagnostic coverage and paired designs.
+Verified archive entries 188

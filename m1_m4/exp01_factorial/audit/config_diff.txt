@@ -1,0 +1,4 @@
+E10 env=1 objective=0 config=identical signature=identical initialization=identical
+E00 env=0 objective=0 config=identical signature=identical initialization=identical
+E01 env=0 objective=1 config=identical signature=identical initialization=identical
+E11 env=1 objective=1 config=identical signature=identical initialization=identical

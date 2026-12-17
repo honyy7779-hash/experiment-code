@@ -1,0 +1,9 @@
+Equal topology, unequal conductance, retained fractions: [0.20588235294117652, 0.7941176470588235]
+Distinct relay paths verified: positive residual F, then zero.
+CPU replay of 32 episodes, 918 actions, including terminal rewards
+Max absolute pre-action F and reward errors: 2.974968738023165e-08 9.241395634851379e-10
+Actor isolation, matched initial policies, stored probabilities and GAE verified.
+Verified 62 hashes, including archived graph and sample lists.
+Frozen checkpoints, 16000 RCF entries, max absolute difference: 0.0
+Same initial actors and training settings, all best and last checkpoints verified.
+Maximum absolute validation metric difference after checkpoint reload: 0.0

@@ -1,0 +1,15 @@
+PASS R0
+PASS R0.1
+PASS R0.2
+PASS R1
+PASS R2
+PASS R3
+PASS R3.1
+PASS S1
+PASS S2
+PASS SM
+PASS R0h
+PASS R1h
+PASS R2h
+PASS empty, singleton, sparse, dense and full strata
+PASS regular ring normalization degeneracy

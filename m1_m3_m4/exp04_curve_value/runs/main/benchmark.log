@@ -1,0 +1,9 @@
+Verified prior hashes, including A/B scores, policies, simulator and graphs: 62
+Verified prior hashes, including E scores, policies, simulator and graphs: 63
+direct 2026 best 2500 0.09873919039383536 7.11
+monotone 2026 best 2500 0.09816206459292054 6.72
+direct 2027 best 2000 0.09863823603891636 6.5
+direct 2027 last 2500 0.09846616495773879 6.72
+monotone 2027 best 2500 0.09827804747280934 9.96
+direct 2028 best 2500 0.09857558147754554 10.88
+monotone 2028 best 2500 0.09941935423722707 11.33

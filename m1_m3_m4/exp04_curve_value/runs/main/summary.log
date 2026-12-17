@@ -1,0 +1,6 @@
+best direct vs E RCF 0.0986510 vs 0.0977733, reduction -0.898% [-1.082,-0.712] wins 0/3
+best monotone vs E RCF 0.0986198 vs 0.0977733, reduction -0.866% [-1.040,-0.688] wins 0/3
+best monotone vs direct RCF 0.0986198 vs 0.0986510, reduction +0.032% [-0.087,+0.154] wins 2/3
+last direct vs E RCF 0.0985936 vs 0.0979223, reduction -0.686% [-0.869,-0.499] wins 0/3
+last monotone vs E RCF 0.0986198 vs 0.0979223, reduction -0.712% [-0.907,-0.515] wins 0/3
+last monotone vs direct RCF 0.0986198 vs 0.0985936, reduction -0.027% [-0.162,+0.112] wins 2/3

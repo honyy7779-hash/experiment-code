@@ -1,0 +1,48 @@
+{
+  "exp": "E01",
+  "baseline": "/root/experiments/ADualindex/MultiDismantler",
+  "original_config": {
+    "cost": "unit",
+    "out": "runs/main",
+    "seed": 2026,
+    "dim": 32,
+    "batch": 768,
+    "envs": 500,
+    "collect_every": 125,
+    "capacity": 100000,
+    "target_every": 1000,
+    "validate_every": 2500,
+    "validation": 512,
+    "lr": 0.0001,
+    "updates": 100000,
+    "minutes": 40.0,
+    "eager": false,
+    "torch": "2.3.1+cu121",
+    "gpu": "NVIDIA GeForce RTX 3080 Ti",
+    "parameters": 7925
+  },
+  "env": "gmm",
+  "objective": "pair_normalized_conductance",
+  "experiment_hashes": {
+    "core.py": "0938e54590731109ea37d61119c61d2b5b7ad6951ff471a5a5615855eafbdf60",
+    "fit.py": "ce144764c3ac1b68ea1574b7cfa9bf4db33116c74bf3be10f28e67678f7071e0",
+    "electric.py": "ad4950f2b7cde3889d2e72a0235f8ba04ad942d7e13a8f7563861813cef7716b",
+    "score.py": "fb14de3cb37b7febb93a08f65f8efbbc9b505fcf5fffffc4c553c532464cb4f7",
+    "group.sh": "8baa4e67eedce5f4bb89a4e32c6f400682978d1f41f7d2ef3a23fa3176e7934b"
+  },
+  "reward_definition": "-cost * F_pair(t+1)",
+  "selection": "RCF",
+  "binary": true,
+  "initial_hash": "a5f6b8988cbcf0d157125f4af61657c53d7b30b9d8784236459bd848e76d1570",
+  "hashes": {
+    "md/model.py": "8db5c87c73b602694b420a5b9ed1becf284f7cef5e244639db52d525c5dd9116",
+    "md/learner.py": "435136e94addd414ac6f1ed4fa0d27759da4dadb546490e55a89f1d98fa33520",
+    "md/env.py": "4e37c5beb5ac32d98093314a5aa2dfb1228a6fd70f80d0ba1bc62d1966f50252",
+    "train.py": "ba307259fa6bb784a129daacad5dcae05057a73bb4153dad7f9d1ee2f0bccc81",
+    "runs/main/unit/best.pt": "c97704c24906e2c8e9c3590b97e9445d88434021f21f20c4b4863f37430fb988"
+  },
+  "manifests": {
+    "train": "9d9cf79744e0b87bbf55c629650acfe1f9944313dfb15480b7856b5e20a035a6",
+    "val": "f2659488fc2d61170474b1e21a2305992d9c05be3474798686fd9d32c9a6e73e"
+  }
+}

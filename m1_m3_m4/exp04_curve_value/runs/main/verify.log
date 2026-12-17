@@ -1,0 +1,13 @@
+Terminal zeros, right-censored masks, masked gradients and bootstrap verified.
+direct 933 steps: unchanged actor, exact area and GAE, matched initial curves, actual 4-step truncation verified.
+monotone 933 steps: unchanged actor, exact area and GAE, matched initial curves, actual 4-step truncation verified.
+{'group': 'E', 'seed': 2026, 'graphs': 512, 'draws': 8, 'value_rmse': 0.017000693827867508, 'value_bias': -0.0026370598934590816, 'curve_rmse': '', 'rise_fraction': '', 'mean_upward_step': ''}
+{'group': 'direct', 'seed': 2026, 'graphs': 512, 'draws': 8, 'value_rmse': 0.019215397536754608, 'value_bias': -0.006041723769158125, 'curve_rmse': 0.047389525920152664, 'rise_fraction': 0.0, 'mean_upward_step': 0.0}
+{'group': 'monotone', 'seed': 2026, 'graphs': 512, 'draws': 8, 'value_rmse': 0.018868647515773773, 'value_bias': -0.00289936363697052, 'curve_rmse': 0.051089461892843246, 'rise_fraction': 0.0, 'mean_upward_step': 0.0}
+{'group': 'E', 'seed': 2027, 'graphs': 512, 'draws': 8, 'value_rmse': 0.012909085489809513, 'value_bias': 0.006802362389862537, 'curve_rmse': '', 'rise_fraction': '', 'mean_upward_step': ''}
+{'group': 'direct', 'seed': 2027, 'graphs': 512, 'draws': 8, 'value_rmse': 0.020041977986693382, 'value_bias': -0.005905244033783674, 'curve_rmse': 0.050891127437353134, 'rise_fraction': 0.0, 'mean_upward_step': 0.0}
+{'group': 'monotone', 'seed': 2027, 'graphs': 512, 'draws': 8, 'value_rmse': 0.019903311505913734, 'value_bias': -0.00134371523745358, 'curve_rmse': 0.050732120871543884, 'rise_fraction': 0.0, 'mean_upward_step': 0.0}
+{'group': 'E', 'seed': 2028, 'graphs': 512, 'draws': 8, 'value_rmse': 0.014448738656938076, 'value_bias': 0.005431463476270437, 'curve_rmse': '', 'rise_fraction': '', 'mean_upward_step': ''}
+{'group': 'direct', 'seed': 2028, 'graphs': 512, 'draws': 8, 'value_rmse': 0.020257290452718735, 'value_bias': -0.005164016969501972, 'curve_rmse': 0.047056883573532104, 'rise_fraction': 0.0, 'mean_upward_step': 0.0}
+{'group': 'monotone', 'seed': 2028, 'graphs': 512, 'draws': 8, 'value_rmse': 0.02041614055633545, 'value_bias': -0.0012462062295526266, 'curve_rmse': 0.050840798765420914, 'rise_fraction': 0.0, 'mean_upward_step': 0.0}
+Verified all 18 checkpoints. Max absolute validation error: 0.0

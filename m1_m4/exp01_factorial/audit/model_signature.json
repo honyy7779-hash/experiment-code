@@ -1,0 +1,76 @@
+{
+  "parameters": 7925,
+  "hops": 3,
+  "state_dict": {
+    "initial.weight": [
+      32,
+      2
+    ],
+    "neighbor.weight": [
+      32,
+      32
+    ],
+    "local.weight": [
+      32,
+      32
+    ],
+    "combine.weight": [
+      32,
+      64
+    ],
+    "project.weight": [
+      32,
+      32
+    ],
+    "project.bias": [
+      32
+    ],
+    "relation.weight": [
+      1,
+      32
+    ],
+    "relation.bias": [
+      1
+    ],
+    "cross.weight": [
+      1,
+      32
+    ],
+    "hidden.weight": [
+      16,
+      32
+    ],
+    "readout.weight": [
+      1,
+      20
+    ],
+    "layer.0.weight": [
+      64,
+      32
+    ],
+    "layer.2.weight": [
+      1,
+      64
+    ]
+  },
+  "original_config": {
+    "cost": "unit",
+    "out": "runs/main",
+    "seed": 2026,
+    "dim": 32,
+    "batch": 768,
+    "envs": 500,
+    "collect_every": 125,
+    "capacity": 100000,
+    "target_every": 1000,
+    "validate_every": 2500,
+    "validation": 512,
+    "lr": 0.0001,
+    "updates": 100000,
+    "minutes": 40.0,
+    "eager": false,
+    "torch": "2.3.1+cu121",
+    "gpu": "NVIDIA GeForce RTX 3080 Ti",
+    "parameters": 7925
+  }
+}

@@ -1,0 +1,3 @@
+D ('F_t', 'D_t') 941 transitions equal to B; perturbed critic columns isolated from actor
+E ('F_t', 'D_t', 'P_t') 941 transitions equal to B; perturbed critic columns isolated from actor
+F ('F_t', 'D_t', 'P_t', 'control', 'data') 941 transitions equal to B; perturbed critic columns isolated from actor

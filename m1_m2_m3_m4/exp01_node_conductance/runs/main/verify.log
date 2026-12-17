@@ -1,0 +1,4 @@
+Matched E initialization and reconstruction. Verified 933 cached log-probabilities, nonzero actor gradient and isolation of F, D, P.
+CPU replay: 32 graphs, 914 actions. Maximum feature and reward errors: 2.9801600631707004e-08 9.271157973278488e-10
+All common weights, initial critic, hyperparameters and 6 new checkpoints verified. Maximum validation drift: 0.0
+Experiment hashes: 27
